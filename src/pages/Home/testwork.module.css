@@ -1,0 +1,197 @@
+.logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: -100px;
+}
+.diva {
+    background-color: #F1DBB6;
+}
+body {
+  font-family: 'Josefin Sans', sans-serif;
+}
+.bodyyy{
+    color: #473A33;
+    margin-top: -70px;
+}
+.logodiv {
+    width: 240px;
+    height: 64px;
+    margin-top: 24px;
+}
+.search {
+    width: 12px;
+    height: 12px;
+}
+.searchp {
+    border: none;
+    outline: none;
+}
+
+.searchdiv {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'josefin sans';
+}
+
+.classdiv {
+    font-family: 'Josefin Sans';
+    font-weight: 300;
+    font-size: 12px;
+    gap: 10px;
+}
+.class{
+    display: flex;
+    gap: 15px;
+}
+
+select {
+    border: none;
+    background-color: transparent;
+
+    outline: none;
+}
+
+.mykbdiv {
+    display: flex;
+    align-items: center;
+}
+
+.favouritediv {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.heart {
+    width: 16.2px;
+    height: 16.2px;
+}
+
+.bag {
+    width: 16.2px;
+    height: 16.2px;
+}
+
+.profilecircle {
+    width: 16px;
+    height: 16px;
+}
+
+.headerp {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 100px;
+    margin-top: 24px;
+}
+
+.entire {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 10px 70px 0px 70px;
+    background-color: #F1DBB6;
+}
+
+.logodiv {
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.mykbdiv {
+    border: 1px solid black;
+    padding: 1px 10px;
+    border-radius: 999px;
+    width: 79px;
+    height: 24px;
+    font-family: 'josefin sans';
+    left: 1244px;
+    top: 105;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+/* new */
+.favouritediv {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.founders {
+    width: 457px;
+    height: 154px;
+    top: 34px;
+    left: 104px;
+}
+
+.founders {
+    font-family: 'marcellus';
+    font-weight: 400px;
+    font-size: 72px;
+    margin-bottom: 0;
+}
+
+.foundersp {
+    width: 428px;
+    height: 234px;
+    top: 188px;
+    left: 104px;
+}
+
+.foundersp {
+    font-family: 'Marcellus';
+    font-weight: 400;
+    font-size: 222px;
+    margin-top: 0;
+}
+
+.wardrobe {
+    width: 541px;
+    height: 68px;
+    top: 419px;
+    left: 104px;
+}
+
+.wordrobe {
+    font-family: 'josefin sans';
+    font-size: 30px;
+    font-weight: 300;
+    margin-top: -200px;
+}
+
+.imagen img {
+    width: 662px;
+    height: 616px;
+    top: 4px;
+    padding-top: 20px;
+    left: 720px;
+}
+
+.bodyandimage {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: -104px 80px;
+}
+
+.book {
+    /* border: 1px solid black; */
+    padding: 10px;
+    width: 150px;
+    border-radius: 999px;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    margin-top: -30px;
+    background-color: black;
+}
+
+.searchp {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
